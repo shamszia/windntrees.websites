@@ -34,7 +34,7 @@
 	</div>	
 	<div>
 		<h4>CRUDView Employee Attendance Software System (Programming Solution)</h4>
-		<div><a href="https://buy.polar.sh/polar_cl_mR4AYLnRIyPBasvKrFtJzdhl0mTyKjAb7DlP73eAxuk">download crudView employee attendance (paid)</a></div>
+		<div><a href="https://www.patreon.com/ShamsZia/posts/crudview-162988185?utm_medium=github&utm_source=windntrees_websites&utm_campaign=postshare_creator&utm_content=join_link">download crudView employee attendance (paid)</a></div>
 		<div>This template provide ready made employee registration and attendance system. This template is a programming solution with source code (MIT).</div>
 	</div>
 </p>
