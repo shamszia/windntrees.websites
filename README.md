@@ -32,10 +32,15 @@
 		<div><a href="https://www.patreon.com/ShamsZia/posts/crudview-diploma-162988952?utm_medium=github&utm_source=windntrees_websites&utm_campaign=postshare_creator&utm_content=join_link">download crudView course invoicing (paid)</a></div>
 		<div>This template provide ready made academy level course listing, student registrations and invoicing. This template is a programming solution with source code (MIT).</div>
 	</div>	
+	<div><img width="811" height="574" alt="course-invoice-3fold" src="https://github.com/user-attachments/assets/0a93ea72-2294-45ac-9a52-6417af3297fd" />
+	</div>
 	<div>
 		<h4>CRUDView Employee Attendance Software System (Programming Solution)</h4>
 		<div><a href="https://www.patreon.com/ShamsZia/posts/crudview-162988185?utm_medium=github&utm_source=windntrees_websites&utm_campaign=postshare_creator&utm_content=join_link">download crudView employee attendance (paid)</a></div>
 		<div>This template provide ready made employee registration and attendance system. This template is a programming solution with source code (MIT).</div>
+	</div>
+	<div>
+<img width="1285" height="548" alt="digital-attendance-register1" src="https://github.com/user-attachments/assets/12cdde1f-5120-4782-a98a-3ebac18fa186" />
 	</div>
 </p>
 <p>
