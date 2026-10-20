@@ -21,6 +21,20 @@
         <p class="pt-2"><a href="https://github.com/shamszia/windntrees.websites">download windntrees.websites (free)</a></p>
 </p>
 <p>
+<div class="row">
+              <div class="col-sm-12 col-md-4 col-lg-4">
+                     <a href="https://github.com/shamszia/windntrees.websites"><img class="img-fluid" src="https://raw.githubusercontent.com/shamszia/windntrees.websites/main/star-admin.png"></a>
+               </div>
+<div class="col-sm-12 col-md-4 col-lg-4">
+                     <a href="https://github.com/shamszia/windntrees.websites"><img class="img-fluid" src="https://raw.githubusercontent.com/shamszia/windntrees.websites/main/admin-sb.png"></a>
+               </div>
+<div class="col-sm-12 col-md-4 col-lg-4">
+                     <a href="https://github.com/shamszia/windntrees.websites"><img class="img-fluid" src="https://raw.githubusercontent.com/shamszia/windntrees.websites/main/celestial.png"></a>
+               </div>
+        </div>       
+</p>
+
+<p>
 	<h3>CRUD2CRUD WindnTrees Paid Website Templates</h3>
 	<div>
 		<h4>CRUDView Display Store Software System (Programming Solution)</h4>
@@ -43,19 +57,7 @@
 <img width="1285" height="548" alt="digital-attendance-register1" src="https://github.com/user-attachments/assets/12cdde1f-5120-4782-a98a-3ebac18fa186" />
 	</div>
 </p>
-<p>
-<div class="row">
-              <div class="col-sm-12 col-md-4 col-lg-4">
-                     <a href="https://github.com/shamszia/windntrees.websites"><img class="img-fluid" src="https://raw.githubusercontent.com/shamszia/windntrees.websites/main/star-admin.png"></a>
-               </div>
-<div class="col-sm-12 col-md-4 col-lg-4">
-                     <a href="https://github.com/shamszia/windntrees.websites"><img class="img-fluid" src="https://raw.githubusercontent.com/shamszia/windntrees.websites/main/admin-sb.png"></a>
-               </div>
-<div class="col-sm-12 col-md-4 col-lg-4">
-                     <a href="https://github.com/shamszia/windntrees.websites"><img class="img-fluid" src="https://raw.githubusercontent.com/shamszia/windntrees.websites/main/celestial.png"></a>
-               </div>
-        </div>       
-</p>
+
 <h3>Benefits:</h3>
 <ul>
 	<li>MVVM</li>
