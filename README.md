@@ -94,9 +94,7 @@
 <p>WindnTrees CRUDS architecture provide efficient means of developing interactive web pages with less and smart programming. Grow in repositories with simple controllers. <a href="https://github.com/shamszia/windntrees.websites">Download</a> bootstrap admin projects and develop data driven dynamic web applications.</p>
 
 
-## Make a Volunteer Payment
-
-If you find this project useful, you may make an optional development services payment.
-
-### Local / Direct Transfers (Pakistan)
-**IBAN:** `PK81MEZN0038010100554386`
+## Make a Volunteer Payment  
+If you find this crud2crud resource useful, you may make an optional support and development services payment.  
+**IBAN**: 'PK81MEZN0038010100554386'  
+**SWIFT/BIC**: 'MEZNPKKA' or 'MEZNPKKAGRD'  
